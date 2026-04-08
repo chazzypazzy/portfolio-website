@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Portfolio</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+
+<header>
+    <h1 th:text="${name}"></h1>
+    <p th:text="${role}"></p>
+</header>
+
+<section>
+    <h2>About Me</h2>
+    <p>I am a passionate Java developer with experience in full-stack development.</p>
+</section>
+
+<section>
+    <h2>Skills</h2>
+    <ul>
+        <li th:each="skill : ${skills}" th:text="${skill}"></li>
+    </ul>
+</section>
+
+<section>
+    <h2>Experience</h2>
+    <p>Technical Player Support Assistant - Rockstar Games</p>
+    <p>WordPress Intern - GAO Tek Inc.</p>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <p>Email: your-email@example.com</p>
+</section>
+
+</body>
+</html>
